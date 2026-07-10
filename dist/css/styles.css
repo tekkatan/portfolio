@@ -544,6 +544,18 @@ summary{
 .about-stats .progress-bars .progress-bar .progress-con .progress .postdb {
   width: 35%;
 }
+.about-stats .progress-bars .progress-bar .progress-con .progress .sel {
+  width: 35%;
+}
+.about-stats .progress-bars .progress-bar .progress-con .progress .testtools {
+  width: 35%;
+}
+.about-stats .progress-bars .progress-bar .progress-con .progress .ps {
+  width: 20%;
+}
+.about-stats .progress-bars .progress-bar .progress-con .progress .aj {
+  width: 20%;
+}
 
 .stat-title {
   text-transform: uppercase;
