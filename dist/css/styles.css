@@ -556,7 +556,9 @@ summary{
 .about-stats .progress-bars .progress-bar .progress-con .progress .aj {
   width: 20%;
 }
-
+.sel{
+  width:35%;
+}
 .stat-title {
   text-transform: uppercase;
   font-size: 1.4rem;
